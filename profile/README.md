@@ -27,7 +27,7 @@ Designed for organizations managing distributed infrastructures, Medulla enables
 - Ubuntu
 - Zorin OS
 - macOS 26.2 or later
-- Android smartphones and tablets (via the MDM module)
+- Android 8.0 or later (smartphones and tablets, via the MDM module)
 
 **Upcoming support:** Debian 13.
 

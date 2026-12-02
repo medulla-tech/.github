@@ -37,7 +37,7 @@ Pensé pour les environnements distribués, Medulla permet de :
 - Ubuntu
 - Zorin OS
 - macOS 26.2 ou ultérieur
-- Smartphones et tablettes Android (via le module MDM)
+- Android 8.0 ou version ultérieure (smartphones et tablettes, via le module MDM)
 
 **Prise en charge à venir :** Debian 13.
 
