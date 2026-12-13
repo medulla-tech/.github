@@ -109,7 +109,7 @@ Medulla s’appuie sur une architecture distribuée reposant sur :
 - Sondes posées sur une machine, un groupe, une entité ou tout le parc
 - Fréquence de mesure à partir de cinq minutes
 - Seuils différents selon l'entité, sur une même sonde
-- 24 sondes livrées : sécurité, système, stockage, service et application
+- 24 sondes livrées : sécurité, système, stockage, réseau, service et application
 - Sondes personnelles (sh sous Linux et macOS, PowerShell sous Windows)
 - Suivi, acquittement et historique des alertes
 - Courbes de mesures, machine par machine
