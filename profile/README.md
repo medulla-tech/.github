@@ -108,7 +108,7 @@ Medulla relies on a distributed architecture using:
 - Probes assigned to a machine, a group, an entity or the whole fleet
 - Measurement frequency from five minutes upwards
 - Different thresholds per entity on the same probe
-- 24 shipped probes: security, system, storage, service and application
+- 24 shipped probes: security, system, storage, network, service and application
 - Custom probes (sh on Linux and macOS, PowerShell on Windows)
 - Alert follow-up, acknowledgement and history
 - Measurement curves, machine by machine
