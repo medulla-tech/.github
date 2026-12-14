@@ -87,7 +87,8 @@ Medulla s’appuie sur une architecture distribuée reposant sur :
 
 - SSH, RDP et VNC via Apache Guacamole
 - Accès distant chiffré, sans VPN
-- Journalisation des sessions et piste d’audit
+- Journalisation des sessions
+- Audit des actions administrateur
 - Accès sécurisé aux postes distants et itinérants
 
 ### Sauvegarde & Restauration
